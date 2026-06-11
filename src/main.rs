@@ -4,7 +4,7 @@ const MINVALUE : f32 = 0.0;
 const MAXVALUE : f32 = 10.0;
 const LR : f32 = 0.01;
 const EXIT_THRESHOLD : f32 = 0.01;
-const DATASET_SIZE : usize = 2;
+const DATASET_SIZE : usize = 100;
 
 struct Model {
     w: f32,
